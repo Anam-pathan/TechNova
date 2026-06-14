@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Product Management</title>
+<link rel="stylesheet" href="../css/product.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h1>🛒 TechNova Products</h1>
+
+    <div class="nav-links">
+        <a href="product.html">Products</a>
+        <a href="order.html">Orders</a>
+        <a href="dashboard.html">Dashboard</a>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<section class="header">
+
+    <h2>Product Management</h2>
+
+    <p>Manage inventory products</p>
+
+    <a href="add-product.html" class="add-btn">+ Add To Card</a>
+
+</section>
+
+<!-- CONTROLS -->
+<section class="controls">
+
+    <input id="search" placeholder="Search product..." oninput="getProducts()">
+
+    <select id="filterCategory" onchange="getProducts()">
+        <option value="">All Categories</option>
+        <option value="mobile">Mobile</option>
+        <option value="laptop">Laptop</option>
+        <option value="watch">Watch</option>
+        <option value="shoes">Shoes</option>
+    </select>
+
+    <select id="sortPrice" onchange="getProducts()">
+        <option value="">Sort Price</option>
+        <option value="low">Low to High</option>
+        <option value="high">High to Low</option>
+    </select>
+
+</section>
+
+<!-- PRODUCTS -->
+<section id="container"></section>
+
+<!-- PAGINATION -->
+<section class="pagination">
+
+    <button onclick="prevPage()">Prev</button>
+
+    <span id="pageNumber">1</span>
+
+    <button onclick="nextPage()">Next</button>
+
+</section>
+
+<script src="../js/product.js"></script>
+
+</body>
+</html>

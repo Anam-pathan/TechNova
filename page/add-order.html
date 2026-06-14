@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Place Order</title>
+<link rel="stylesheet" href="../css/add-order.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>🛒 Place Your Order</h1>
+    <a href="order.html">Back</a>
+</nav>
+
+<section class="form">
+
+    <input id="product" placeholder="Product Name">
+    <input id="brand" placeholder="Brand">
+    <input id="category" placeholder="Category">
+    <input id="quantity" type="number" placeholder="Quantity">
+
+    <select id="status">
+        <option>Pending</option>
+    </select>
+
+    <button onclick="placeOrder()">Place Order</button>
+
+</section>
+
+<script src="../js/add-order.js"></script>
+
+</body>
+</html>

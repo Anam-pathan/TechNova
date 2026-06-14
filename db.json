@@ -1,0 +1,303 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 15 Pro",
+      "brand": "Apple",
+      "category": "mobile",
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500",
+      "price": 134999,
+      "usd": 1600,
+      "gbp": 1260,
+      "stock": 12
+    },
+    {
+      "id": "5",
+      "name": "Xiaomi 14 Ultra",
+      "brand": "Xiaomi",
+      "category": "mobile",
+      "image": "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=500",
+      "price": 79999,
+      "usd": 950,
+      "gbp": 750,
+      "stock": 15
+    },
+    {
+      "id": "6",
+      "name": "Realme GT 6",
+      "brand": "Realme",
+      "category": "mobile",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500",
+      "price": 35999,
+      "usd": 430,
+      "gbp": 340,
+      "stock": 20
+    },
+    {
+      "id": "7",
+      "name": "MacBook Air M3",
+      "brand": "Apple",
+      "category": "laptop",
+      "image": "https://images.unsplash.com/photo-1517336714739-489689fd1ca8?w=500",
+      "price": 129999,
+      "usd": 1540,
+      "gbp": 1210,
+      "stock": 8
+    },
+    {
+      "id": "8",
+      "name": "Dell XPS 15",
+      "brand": "Dell",
+      "category": "laptop",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500",
+      "price": 119999,
+      "usd": 1420,
+      "gbp": 1120,
+      "stock": 5
+    },
+    {
+      "id": "9",
+      "name": "HP Pavilion Gaming",
+      "brand": "HP",
+      "category": "laptop",
+      "image": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=500",
+      "price": 74999,
+      "usd": 890,
+      "gbp": 700,
+      "stock": 13
+    },
+    {
+      "id": "10",
+      "name": "Lenovo Legion 5",
+      "brand": "Lenovo",
+      "category": "laptop",
+      "image": "https://images.unsplash.com/photo-1611078489935-0cb964de46d6?w=500",
+      "price": 99999,
+      "usd": 1180,
+      "gbp": 930,
+      "stock": 10
+    },
+    {
+      "id": "11",
+      "name": "Asus ROG Strix",
+      "brand": "Asus",
+      "category": "laptop",
+      "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=500",
+      "price": 149999,
+      "usd": 1770,
+      "gbp": 1400,
+      "stock": 4
+    },
+    {
+      "id": "12",
+      "name": "Acer Nitro V",
+      "brand": "Acer",
+      "category": "laptop",
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=500",
+      "price": 68999,
+      "usd": 820,
+      "gbp": 650,
+      "stock": 14
+    },
+    {
+      "id": "13",
+      "name": "Apple Watch Ultra 2",
+      "brand": "Apple",
+      "category": "watch",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500",
+      "price": 89999,
+      "usd": 1060,
+      "gbp": 840,
+      "stock": 11
+    },
+    {
+      "id": "14",
+      "name": "Samsung Galaxy Watch 6",
+      "brand": "Samsung",
+      "category": "watch",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
+      "price": 24999,
+      "usd": 300,
+      "gbp": 240,
+      "stock": 19
+    },
+    {
+      "id": "15",
+      "name": "Noise ColorFit Pro",
+      "brand": "Noise",
+      "category": "watch",
+      "image": "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=500",
+      "price": 4999,
+      "usd": 60,
+      "gbp": 48,
+      "stock": 28
+    },
+    {
+      "id": "16",
+      "name": "Boat Xtend Smartwatch",
+      "brand": "Boat",
+      "category": "watch",
+      "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=500",
+      "price": 3999,
+      "usd": 48,
+      "gbp": 38,
+      "stock": 35
+    },
+    {
+      "id": "17",
+      "name": "FireBoltt Ninja",
+      "brand": "FireBoltt",
+      "category": "watch",
+      "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500",
+      "price": 2999,
+      "usd": 36,
+      "gbp": 29,
+      "stock": 41
+    },
+    {
+      "id": "18",
+      "name": "Fossil Gen 6",
+      "brand": "Fossil",
+      "category": "watch",
+      "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=500",
+      "price": 21999,
+      "usd": 260,
+      "gbp": 205,
+      "stock": 9
+    },
+    {
+      "id": "19",
+      "name": "Nike Air Max",
+      "brand": "Nike",
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+      "price": 9999,
+      "usd": 120,
+      "gbp": 95,
+      "stock": 25
+    },
+    {
+      "id": "20",
+      "name": "Adidas Ultraboost",
+      "brand": "Adidas",
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
+      "price": 11999,
+      "usd": 142,
+      "gbp": 112,
+      "stock": 20
+    },
+    {
+      "id": "21",
+      "name": "Puma RS-X",
+      "brand": "Puma",
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500",
+      "price": 8999,
+      "usd": 108,
+      "gbp": 85,
+      "stock": 18
+    },
+    {
+      "id": "22",
+      "name": "Reebok Zig Kinetica",
+      "brand": "Reebok",
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=500",
+      "price": 7999,
+      "usd": 95,
+      "gbp": 75,
+      "stock": 16
+    },
+    {
+      "id": "23",
+      "name": "New Balance 574",
+      "brand": "New Balance",
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=500",
+      "price": 10999,
+      "usd": 130,
+      "gbp": 102,
+      "stock": 21
+    },
+    {
+      "id": "24",
+      "name": "Converse Chuck Taylor",
+      "brand": "Converse",
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=500",
+      "price": 5999,
+      "usd": 72,
+      "gbp": 57,
+      "stock": 30
+    },
+    {
+      "name": "apple",
+      "brand": "Apple",
+      "category": "Mobile",
+      "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/e/r/f/-original-imagtc6fhrevqyy7.jpeg",
+      "price": 2000000,
+      "id": "Fv1XZm-zxuU"
+    },
+    {
+      "brand": "Apple",
+      "category": "Mobile",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+      "price": "80000",
+      "stock": "",
+      "id": "GxzI8EewO1g"
+    }
+  ],
+  "orders": [
+    {
+      "customer": "Anam",
+      "product": "watch",
+      "quantity": "1",
+      "status": "Delivered",
+      "id": "KxFzTNDspjY"
+    },
+    {
+      "customer": "Anam",
+      "product": "watch",
+      "brand": "Apple",
+      "category": "Mobile",
+      "quantity": "1",
+      "status": "Pending",
+      "id": "ZE9tVtsuzxU"
+    },
+    {
+      "customer": "Anam",
+      "product": "watch",
+      "brand": "Apple",
+      "category": "Mobile",
+      "quantity": 1,
+      "status": "Pending",
+      "id": "5RMK47xvXxo"
+    },
+    {
+      "product": "watch",
+      "brand": "Apple",
+      "category": "Mobile",
+      "quantity": "1",
+      "status": "Pending",
+      "id": "0KCNrRClCaw"
+    },
+    {
+      "product": "mobile",
+      "brand": "Apple",
+      "category": "Mobile",
+      "quantity": "1",
+      "status": "Pending",
+      "id": "D3EO04bsdXU"
+    },
+    {
+      "product": "laptop",
+      "brand": "Apple",
+      "category": "Mobile",
+      "quantity": "1",
+      "status": "Pending",
+      "id": "AMjUXAYXrRY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

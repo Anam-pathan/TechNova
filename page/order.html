@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Orders</title>
+<link rel="stylesheet" href="../css/order.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h1>🛍️ TechNova User Panel</h1>
+
+    <div class="nav-links">
+        <a href="../page/product.html">Products</a>
+        <a href="../page/order.html">My Orders</a>
+
+    </div>
+</nav>
+
+<!-- HEADER -->
+<section class="header">
+    <h2>My Orders</h2>
+    <p>Track and manage your orders</p>
+         <h1> <a href="../page/add-order.html">Place Order</a></h1>  
+</section>
+
+<!-- SEARCH -->
+<section class="search">
+    <input id="search" placeholder="Search orders..." oninput="searchOrders()">
+</section>
+
+<!-- TABLE -->
+<section class="table">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Product</th>
+                <th>Brand</th>
+                <th>Category</th>
+                <th>Qty</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="orderContainer"></tbody>
+    </table>
+</section>
+
+<script src="../js/order.js"></script>
+
+</body>
+</html>
